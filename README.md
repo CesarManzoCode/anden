@@ -6,6 +6,14 @@ Corre contenedores de proceso con un runtime propio sobre el kernel del host, du
 
 Cada resultado se mide con un cliente externo y contra una comparación externa, nunca contra una opinión.
 
+<p align="center"><img src=".github/media/anden-despertar.webp" alt="Despertar al primer byte en ms, p50, p90, p99 y máximo con 100 despertares cada una: criu-restore, anden-restore, runc, anden-relaunch y crun." width="100%"></p>
+
+<sub>Las dos rutas de despertar junto a runc, crun y CRIU, de C13 · Imagen del <a href="https://cesarmanzo-portafolio.vercel.app/projects/anden">portafolio</a>.</sub>
+
+<p align="center"><img src=".github/media/anden-fases.webp" alt="Un despertar por relanzamiento partido en siete fases: detección, colocación, rootfs, red, arranque, disponibilidad y primer byte." width="80%"></p>
+
+<sub>Un despertar por relanzamiento en sus siete fases, de <code>acceptance/c12_phases.py</code> · Imagen del <a href="https://cesarmanzo-portafolio.vercel.app/projects/anden">portafolio</a>.</sub>
+
 ## Estado por fase
 
 | Fase | Contenido | Estado |
